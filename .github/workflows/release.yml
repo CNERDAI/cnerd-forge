@@ -55,7 +55,7 @@ jobs:
           [[ "${AZURE_CLIENT_ID,,}" == 'ad2f35ef-9ac0-44b1-8c44-e9627f796b10' ]] || { echo 'Unexpected signing application.'; exit 1; }
           [[ "$GITHUB_SHA" == "$CNERD_CANDIDATE_SHA" ]] || { echo 'Candidate SHA disagrees with dispatched tag.'; exit 1; }
       - name: Verify Azure OIDC authentication
-        uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2
+        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: 83d12300-201a-4397-8dcf-b668150409d8
@@ -232,7 +232,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Native build failed.' }
       - name: Authenticate Windows signer with GitHub OIDC
         if: runner.os == 'Windows'
-        uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2
+        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: 83d12300-201a-4397-8dcf-b668150409d8
