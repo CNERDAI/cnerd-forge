@@ -1,6 +1,6 @@
 [package]
 name = "cnerd-agent-center"
-version = "0.1.172"
+version = "0.1.173"
 default-run = "cnerd-agent-center"
 autobins = false
 description = "A local-first control center for transparent Codex development sessions"

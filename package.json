@@ -2,7 +2,7 @@
   "name": "cnerd-agent-center",
   "private": true,
   "license": "Apache-2.0",
-  "version": "0.1.172",
+  "version": "0.1.173",
   "packageManager": "pnpm@11.11.0",
   "type": "module",
   "scripts": {

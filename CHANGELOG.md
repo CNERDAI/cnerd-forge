@@ -4,7 +4,11 @@ Historical source milestones retained from the README. These entries describe de
 
 See the [README](README.md) for current download routes and the [public-preview release draft](docs/releases/PUBLIC-PREVIEW-DRAFT.md) for launch preparation.
 
-## v0.1.172 (source only, not yet published)
+## v0.1.173 (source only, not yet published)
+
+- Fix for a timing failure in the native self-test, seen on Windows CI. A finished run is recorded a moment before Forge is ready for the next message, and the test sometimes sent its next message, or closed the session, in that gap and was refused as busy. The test now retries only that refusal, for up to five seconds. The app itself is unchanged.
+
+## v0.1.172 (Mac build notarized locally; Windows installer not built)
 
 Simple workspace redesign on branch `feat/v0.1.172-simple-mode`. The AI drafting commands were checked against Codex CLI 0.174.0 with canned and one live reply; they have not been exercised end to end in a packaged app.
 

@@ -398,6 +398,54 @@ pub(crate) fn start_driver(app: AppHandle) {
     });
 }
 
+const QA_BUSY_REFUSAL: &str = "must finish or be cancelled before starting another operation";
+
+/// A run's terminal record is written before the adapter releases its foreground
+/// operation, so a send or close issued right after `wait_terminal` can be refused as
+/// busy. Retry only that refusal; a reserve refusal changes no state.
+async fn when_idle<T, F, Fut>(mut attempt: F) -> Result<T, String>
+where
+    F: FnMut() -> Fut,
+    Fut: std::future::Future<Output = Result<T, String>>,
+{
+    for _ in 0..200 {
+        match attempt().await {
+            Err(error) if error.contains(QA_BUSY_REFUSAL) => {
+                tokio::time::sleep(Duration::from_millis(25)).await
+            }
+            result => return result,
+        }
+    }
+    Err("QA runtime stayed busy for five seconds.".into())
+}
+
+async fn send_when_idle(
+    app: &AppHandle,
+    session_id: &str,
+    prompt: &str,
+) -> Result<crate::TaskDispatch, String> {
+    when_idle(|| {
+        crate::send_task(
+            app.clone(),
+            session_id.to_string(),
+            prompt.to_string(),
+            None,
+            None,
+            Some(false),
+            None,
+            None,
+            app.state::<AppState>(),
+        )
+    })
+    .await
+}
+
+async fn close_when_idle(app: &AppHandle, session_id: &str) -> Result<(), String> {
+    when_idle(|| crate::close_runtime_session(session_id.to_string(), app.state::<AppState>()))
+        .await
+        .map(|_| ())
+}
+
 async fn wait_terminal(app: &AppHandle, run_id: &str) -> Result<crate::core::RunHistory, String> {
     for _ in 0..200 {
         let history = app.state::<AppState>().db.run_history(run_id)?;
@@ -545,22 +593,12 @@ async fn smoke(app: &AppHandle) -> Result<Value, String> {
         }
         let resumed =
             crate::resume_session(app.clone(), sessions[0].id.clone(), state.clone()).await?;
-        let dispatch = crate::send_task(
-            app.clone(),
-            resumed.session_id.clone(),
-            "[qa:complete] after restart".into(),
-            None,
-            None,
-            Some(false),
-            None,
-            None,
-            state.clone(),
-        )
-        .await?;
+        let dispatch =
+            send_when_idle(app, &resumed.session_id, "[qa:complete] after restart").await?;
         if wait_terminal(app, &dispatch.run.id).await?.run.state != "completed" {
             return Err("Restarted session did not complete a scripted task.".into());
         }
-        crate::close_runtime_session(resumed.session_id, state.clone()).await?;
+        close_when_idle(app, &resumed.session_id).await?;
         return Ok(
             json!({"pass":true,"reopenedProject":id,"persistedRuns":3,"resumedRun":dispatch.run.id,"version":env!("CARGO_PKG_VERSION")}),
         );
@@ -587,19 +625,7 @@ async fn smoke(app: &AppHandle) -> Result<Value, String> {
         state.clone(),
     )
     .await?;
-    let send = |prompt: &'static str| {
-        crate::send_task(
-            app.clone(),
-            runtime.session_id.clone(),
-            prompt.into(),
-            None,
-            None,
-            Some(false),
-            None,
-            None,
-            state.clone(),
-        )
-    };
+    let send = |prompt: &'static str| send_when_idle(app, &runtime.session_id, prompt);
     let complete = send("[qa:complete]").await?;
     let history = wait_terminal(app, &complete.run.id).await?;
     if history.run.state != "completed"
@@ -667,7 +693,7 @@ async fn smoke(app: &AppHandle) -> Result<Value, String> {
     if wait_terminal(app, &cancelled.run.id).await?.run.state != "cancelled" {
         return Err("QA cancellation did not persist.".into());
     }
-    crate::close_runtime_session(runtime.session_id.clone(), state.clone()).await?;
+    close_when_idle(app, &runtime.session_id).await?;
     let group_id = crate::persistence::SOFTWARE_DEVELOPMENT_GROUP_ID;
     let preview = state
         .db
