@@ -1,0 +1,22 @@
+{
+  "identifier": "com.cnerd.agentcenter.qa",
+  "build": {
+    "devUrl": null
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "CNerd Forge \u2014 Native QA",
+        "visible": false,
+        "backgroundThrottling": "disabled",
+        "width": 1320,
+        "height": 820
+      }
+    ]
+  },
+  "bundle": {
+    "active": false,
+    "externalBin": []
+  }
+}

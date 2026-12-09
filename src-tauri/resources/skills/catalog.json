@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "cnerd:skill:design-taste-frontend",
+      "name": "design-taste-frontend",
+      "optInOnly": true,
+      "displayName": "Taste Skill",
+      "description": "Design and review websites and app screens with researched art direction and browser checks. Scripts need Node.js 22+ and Chrome/Edge/Chromium; image search needs network access.",
+      "license": "MIT",
+      "source": "https://github.com/Leonxlnx/taste-skill/tree/6010f91a9935f1c167dfc500fb1a475681892e6b/skills/taste-skill",
+      "version": "2.1.4",
+      "core": false,
+      "updatedAt": "2026-10-24T09:30:00-04:00"
+    },
+    {
+      "id": "cnerd:skill:reverse-engineer-anything",
+      "name": "reverse-engineer-anything",
+      "optInOnly": true,
+      "displayName": "REA — Reverse Engineer Anything",
+      "description": "Analyze shipped applications, binaries, packages and runtime behavior with evidence. Instructions only: requires separately configured REA MCP or CLI tools; native analysis may require an analysis engine.",
+      "license": "MIT",
+      "source": "https://github.com/morluto/rea/tree/3d84215bb2dde12b17ca311a6f369301d6a76a78/.agents/skills/reverse-engineer-anything",
+      "version": "48",
+      "core": false,
+      "updatedAt": "2026-10-24T09:30:00-04:00"
+    },
+    {
+      "id": "cnerd:skill:common-sense-ui",
+      "name": "common-sense-ui",
+      "displayName": "Common Sense UI",
+      "description": "Reuse suitable controls and verify accessible, consistent interfaces with selective design references.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.0.2",
+      "core": true,
+      "updatedAt": "2026-09-17T09:00:00-04:00"
+    },
+    {
+      "id": "cnerd:skill:loopy",
+      "name": "loopy",
+      "displayName": "Loopy",
+      "description": "Discover, design, run, and assess bounded feedback loops with evidence and stopping conditions.",
+      "license": "MIT",
+      "source": "https://github.com/Forward-Future/loopy",
+      "version": "1.0.3",
+      "core": false,
+      "updatedAt": "2026-09-17T09:00:00-04:00"
+    },
+    {
+      "id": "cnerd:skill:operational-integrity",
+      "name": "operational-integrity",
+      "displayName": "Operational Integrity",
+      "description": "Preserve state, recovery, and fresh verification during consequential operations.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.1.1",
+      "core": true,
+      "updatedAt": "2026-09-17T09:00:00-04:00"
+    },
+    {
+      "id": "cnerd:skill:understand-first",
+      "name": "understand-first",
+      "displayName": "Understand First",
+      "description": "Align intent, constraints, relevant evidence, and acceptance criteria before planning or acting.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.0.1",
+      "core": true,
+      "updatedAt": "2026-09-13T19:22:34-04:00"
+    },
+    {
+      "id": "cnerd:skill:minimal-change",
+      "name": "minimal-change",
+      "displayName": "Minimal Change",
+      "description": "Implement scoped fixes and features or review complexity using the smallest maintainable change.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.0.0",
+      "core": true,
+      "updatedAt": "2026-09-13T19:22:34-04:00"
+    },
+    {
+      "id": "cnerd:skill:context-efficiency",
+      "name": "context-efficiency",
+      "displayName": "Context Efficiency",
+      "description": "Prepare targeted context and compact handoffs; diagnose token use without unsupported savings claims.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.0.0",
+      "core": true,
+      "updatedAt": "2026-09-13T19:22:34-04:00"
+    },
+    {
+      "id": "cnerd:skill:build-deploy-install",
+      "name": "build-deploy-install",
+      "displayName": "Build, Deploy, and Install",
+      "description": "Build supported platforms, preserve data during authorized deployment, and return verified installation links.",
+      "license": "CNERD user-authorized bundled content",
+      "source": "CNerd Forge bundled skill",
+      "version": "1.0.1",
+      "core": true,
+      "updatedAt": "2026-11-02T00:00:00-05:00"
+    }
+  ]
+}

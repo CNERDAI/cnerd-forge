@@ -1,0 +1,55 @@
+.DS_Store
+CNERD-Agent-Center-Codex-Handoff.zip
+repo-audit.zip
+node_modules/
+.pnpm-store/
+dist/
+artifacts/gx10/
+target/
+src-tauri/binaries/cnerd-*
+src-tauri/gen/schemas/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.env
+.env.*
+!.env.example
+.npmrc
+!.npmrc.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+**/.cargo/credentials
+**/.cargo/credentials.toml
+*-credentials.json
+service-account*.json
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Local Codex configuration is not part of the CNERD product source.
+/.codex/
+
+# Retained local packaging outputs are not release source.
+/artifacts/local-test-builds/
+/artifacts/release/
+
+# Preserve local sync-conflict evidence without compiling or publishing it.
+**/*.sync-conflict-*
+
+# CI-only unsigned packages are never release source.
+/artifacts/unsigned-candidate/
+
+# Private public-preview rollout evidence stays local; it is never release source.
+/docs/public-preview/

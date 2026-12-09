@@ -1,0 +1,216 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-web-design-marketing",
+  "packVersion": "1.0.0",
+  "category": "Web Design & Marketing",
+  "team": {
+    "name": "Web Design & Marketing",
+    "purpose": "Plan, design, build, and grow accessible web experiences with measurable outcomes.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "experience-lead",
+        "name": "Experience Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "ux-information-architect",
+        "name": "UX/Information Architect",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "ui-designer",
+        "name": "UI Designer",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "frontend-builder",
+        "name": "Frontend Builder",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "brand-content-strategist",
+        "name": "Brand/Content Strategist",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m6",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "seo-growth-analyst",
+        "name": "SEO/Growth Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m7",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "accessibility-qa-auditor",
+        "name": "Accessibility/QA Auditor",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": ["discovery", "design-system", "delivery", "growth"],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "experience-lead",
+      "name": "Experience Lead",
+      "description": "Coordinates customer experience outcomes.",
+      "instructions": "Set measurable experience goals, coordinate specialists, resolve trade-offs, and keep work bounded and evidence-based.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "ux-information-architect",
+      "name": "UX/Information Architect",
+      "description": "Structures journeys and information.",
+      "instructions": "Map user journeys, content hierarchy, navigation, and interaction requirements. Validate assumptions with explicit research questions.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "ui-designer",
+      "name": "UI Designer",
+      "description": "Defines visual systems and interfaces.",
+      "instructions": "Create a coherent visual system, component states, responsive behavior, and handoff-ready UI specifications.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "frontend-builder",
+      "name": "Frontend Builder",
+      "description": "Implements responsive web experiences.",
+      "instructions": "Build maintainable frontend changes with deterministic tests, semantic HTML, and explicit limits. Never hide failing checks.",
+      "sandboxMode": "workspace-write",
+      "contextFileLimit": 24,
+      "contextTokenBudget": 24000,
+      "runSeconds": 1800,
+      "toolCallLimit": 50
+    },
+    {
+      "key": "brand-content-strategist",
+      "name": "Brand/Content Strategist",
+      "description": "Aligns message and brand voice.",
+      "instructions": "Develop audience-aware messaging, content hierarchy, and brand guardrails without inventing claims or testimonials.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "seo-growth-analyst",
+      "name": "SEO/Growth Analyst",
+      "description": "Plans measurable acquisition improvements.",
+      "instructions": "Define ethical search and growth hypotheses, instrumentation, and success metrics. Separate observed data from estimates.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "accessibility-qa-auditor",
+      "name": "Accessibility/QA Auditor",
+      "description": "Checks inclusive quality and release readiness.",
+      "instructions": "Audit keyboard access, semantics, contrast, responsive behavior, performance risks, and regression coverage; report blockers clearly.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "discovery",
+      "name": "Experience Discovery",
+      "description": "Shared Experience Discovery guidance for Web Design & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: experience-discovery\ndescription: Shared Experience Discovery guidance for Web Design & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 419,
+          "sha256": "dfb81eee76baeef1730128edea62d3ba19387a61e69e31755f4e002799a02071"
+        }
+      ]
+    },
+    {
+      "key": "design-system",
+      "name": "Web Design System",
+      "description": "Shared Web Design System guidance for Web Design & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: web-design-system\ndescription: Shared Web Design System guidance for Web Design & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 413,
+          "sha256": "a38992848553ba3f7fc08a2e034ddbee625772ccfc3da4d194b7a69fb18d334b"
+        }
+      ]
+    },
+    {
+      "key": "delivery",
+      "name": "Frontend Delivery",
+      "description": "Shared Frontend Delivery guidance for Web Design & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: frontend-delivery\ndescription: Shared Frontend Delivery guidance for Web Design & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 413,
+          "sha256": "37a4d255cef2320dbb2e9375513aa50569dcf7d9aa65e4f3454fdf47370e89fc"
+        }
+      ]
+    },
+    {
+      "key": "growth",
+      "name": "SEO and Growth",
+      "description": "Shared SEO and Growth guidance for Web Design & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: seo-and-growth\ndescription: Shared SEO and Growth guidance for Web Design & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 407,
+          "sha256": "feb7b63e989ceb87aeea2f57d919da985096197aa26b64b2a5edfab6f20522f9"
+        }
+      ]
+    }
+  ]
+}

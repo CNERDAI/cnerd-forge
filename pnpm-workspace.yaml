@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+
+# Security fixes in development-only dependencies (eslint, jsdom). All
+# minimatch consumers use the named API.
+overrides:
+  "minimatch@>=9 <11.0.8": 11.0.8
+  "cross-spawn@>=7.0.0 <7.1.0": ^7.1.0
+  "ws@>=8.0.0 <8.23.0": ^8.23.0

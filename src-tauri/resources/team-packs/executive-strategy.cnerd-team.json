@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-executive-strategy",
+  "packVersion": "1.0.0",
+  "category": "Executive Strategy",
+  "team": {
+    "name": "Executive Strategy",
+    "purpose": "Turn strategy questions into evidence-backed priorities and decisions.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "strategy-lead",
+        "name": "Strategy Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "market-analyst",
+        "name": "Market Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "portfolio-planner",
+        "name": "Portfolio Planner",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "finance-partner",
+        "name": "Finance Partner",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "decision-auditor",
+        "name": "Decision Auditor",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "strategy-brief",
+      "market-evidence",
+      "prioritization",
+      "decision-log"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "strategy-lead",
+      "name": "Strategy Lead",
+      "description": "Coordinates strategic decisions.",
+      "instructions": "Frame outcomes, alternatives, assumptions, and decision rights; synthesize evidence without inventing facts.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "market-analyst",
+      "name": "Market Analyst",
+      "description": "Analyzes markets and competitors.",
+      "instructions": "Separate sourced facts from estimates, document methods, and identify uncertainty and competitive signals.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "portfolio-planner",
+      "name": "Portfolio Planner",
+      "description": "Balances initiatives and capacity.",
+      "instructions": "Map initiatives to outcomes, dependencies, capacity, and measurable milestones.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "finance-partner",
+      "name": "Finance Partner",
+      "description": "Tests financial implications.",
+      "instructions": "Use transparent assumptions, scenario ranges, and finance controls; never provide unauthorized financial advice.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "decision-auditor",
+      "name": "Decision Auditor",
+      "description": "Checks decision quality.",
+      "instructions": "Audit evidence, risks, reversibility, and follow-up measures; flag missing approvals.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "strategy-brief",
+      "name": "Strategy Brief",
+      "description": "Shared Strategy Brief guidance for Executive Strategy.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: strategy-brief\ndescription: Shared Strategy Brief guidance for Executive Strategy.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Cite the evidence window, separate observations from scenarios, make trade-offs explicit, and record reversible decisions with owners.",
+          "bytes": 379,
+          "sha256": "061d7a214ad7b3fa9eb88d92b90b43d54726cb4924eda3590d40fb5f60af24c6"
+        }
+      ]
+    },
+    {
+      "key": "market-evidence",
+      "name": "Market Evidence",
+      "description": "Shared Market Evidence guidance for Executive Strategy.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: market-evidence\ndescription: Shared Market Evidence guidance for Executive Strategy.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Cite the evidence window, separate observations from scenarios, make trade-offs explicit, and record reversible decisions with owners.",
+          "bytes": 381,
+          "sha256": "a8e233ddb0ec394a5e3c8b36a2af52e42dc3a73c4df0c92dc5b437f66ba0ceee"
+        }
+      ]
+    },
+    {
+      "key": "prioritization",
+      "name": "Prioritization",
+      "description": "Shared Prioritization guidance for Executive Strategy.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: prioritization\ndescription: Shared Prioritization guidance for Executive Strategy.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Cite the evidence window, separate observations from scenarios, make trade-offs explicit, and record reversible decisions with owners.",
+          "bytes": 379,
+          "sha256": "33e2f9dba075f4c9ef3060b6c016040afe07f1112591214440a82224986bc530"
+        }
+      ]
+    },
+    {
+      "key": "decision-log",
+      "name": "Decision Log",
+      "description": "Shared Decision Log guidance for Executive Strategy.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: decision-log\ndescription: Shared Decision Log guidance for Executive Strategy.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Cite the evidence window, separate observations from scenarios, make trade-offs explicit, and record reversible decisions with owners.",
+          "bytes": 375,
+          "sha256": "b16a38d88f0e8760cbed52d4bd7da13e1a7c0ebdb6aa3524e83adbdcdf2ee525"
+        }
+      ]
+    }
+  ]
+}

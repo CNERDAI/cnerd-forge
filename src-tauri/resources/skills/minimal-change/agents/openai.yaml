@@ -1,0 +1,7 @@
+interface:
+  display_name: "Minimal Change"
+  short_description: "Make the smallest maintainable, verified change"
+  default_prompt: "Use $minimal-change to complete this scoped coding task with existing capabilities, preserved requirements, and focused verification."
+
+policy:
+  allow_implicit_invocation: true

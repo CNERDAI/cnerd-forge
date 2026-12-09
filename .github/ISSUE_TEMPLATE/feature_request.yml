@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement to CNerd Forge.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, then the change you would like. Do not include secrets, private paths, or project content.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: How should Forge behave? Note any effect on permissions, approvals, or data sent to a provider.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: input
+    id: version
+    attributes:
+      label: Forge version you are using
+      placeholder: v0.1.170

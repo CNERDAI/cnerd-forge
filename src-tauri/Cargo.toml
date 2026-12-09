@@ -1,0 +1,74 @@
+[package]
+name = "cnerd-agent-center"
+version = "0.1.172"
+default-run = "cnerd-agent-center"
+autobins = false
+description = "A local-first control center for transparent Codex development sessions"
+authors = ["CNerd Forge contributors"]
+license = "Apache-2.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "cnerd_agent_center_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+native-qa = []
+
+[[bin]]
+name = "cnerd-agent-center"
+path = "src/main.rs"
+
+[[bin]]
+name = "cnerd"
+path = "src/bin/cnerd.rs"
+
+[[bin]]
+name = "cnerd-qa-provider"
+path = "src/bin/cnerd-qa-provider.rs"
+required-features = ["native-qa"]
+
+[build-dependencies]
+serde_json = "1"
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+# Same crate tauri-plugin-dialog uses; needed for a synchronous alert before the event loop starts.
+rfd = { version = "0.16", default-features = false }
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1.1"
+chrono = { version = "0.4", features = ["serde"] }
+rusqlite = { version = "0.43", features = ["bundled", "backup"] }
+portable-pty = "0.9"
+thiserror = "2"
+tokio = { version = "1", features = ["io-util", "macros", "process", "rt-multi-thread", "sync", "time"] }
+uuid = { version = "1", features = ["serde", "v4"] }
+sha2 = "0.10"
+base64 = "0.22"
+libc = "0.2"
+interprocess = { version = "2.4.3", features = ["tokio"] }
+dirs = "6"
+dunce = "=1.0.5"
+keyring = "4.1.5"
+widestring = "1"
+reqwest = { version = "0.13", features = ["json", "stream"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+trash = "5"
+url = "2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = "0.10"
+security-framework = "3.7"
+security-framework-sys = "2.17"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSApplication", "NSAttributedString", "NSResponder"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSAttributedString", "NSData", "NSDictionary", "NSString", "NSThread"] }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loopy"
+  short_description: "Choose and verify a bounded feedback workflow"
+  default_prompt: "Use $loopy to choose the relevant workflow for my request, preserve its boundaries, and report evidence and stopping conditions."

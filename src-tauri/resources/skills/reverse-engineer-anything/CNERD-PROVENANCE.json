@@ -1,0 +1,21 @@
+{
+  "bundleVersion": "48",
+  "source": "https://github.com/morluto/rea",
+  "sourcePath": ".agents/skills/reverse-engineer-anything",
+  "resolvedCommit": "3d84215bb2dde12b17ca311a6f369301d6a76a78",
+  "license": "MIT",
+  "importedAt": "2026-10-24",
+  "upstreamFiles": {
+    "SKILL.md": "b342e711bf1c3d597ed4898b5960558ed9194703",
+    "references/android-applications.md": "34fb4aa3438dabd2e7ed47e963b4c77f62d54a12",
+    "references/connection-and-recovery.md": "2e510b5f8738427529fcbb523ff5f7eacca24198",
+    "references/environments.md": "a07d768471dbf8abe54c8e9791c07fa9926f15a7",
+    "references/evidence-workflows.md": "4cff9682338bc37e88f9262fdd11051084fc7466",
+    "references/javascript-applications.md": "9c3508571da729ac6e69dc95f2bf7cd028741bbf",
+    "references/native-and-artifacts.md": "f2a48868bd4a553c97a435a48931d19bccfc34e6",
+    "references/runtime-observation.md": "baddcda226fdf466bf2abd3035f9ac48f523c138",
+    "LICENSE": "2d476d24fa5a9ae2ab35e5fd121494049eb2ee5d"
+  },
+  "modifications": "None to upstream files; added LICENSE and CNERD-PROVENANCE.json.",
+  "qualification": "Draft optional add-on; import does not confer behavioral qualification or additional permissions."
+}

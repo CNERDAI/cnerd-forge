@@ -1,0 +1,21 @@
+{
+  "templates": [
+    { "id": "patent-creation", "file": "patent-creation.cnerd-team.json" },
+    {
+      "id": "web-design-marketing",
+      "file": "web-design-marketing.cnerd-team.json"
+    },
+    {
+      "id": "executive-strategy",
+      "file": "executive-strategy.cnerd-team.json"
+    },
+    {
+      "id": "business-operations",
+      "file": "business-operations.cnerd-team.json"
+    },
+    { "id": "sales-marketing", "file": "sales-marketing.cnerd-team.json" },
+    { "id": "customer-success", "file": "customer-success.cnerd-team.json" },
+    { "id": "finance", "file": "finance.cnerd-team.json" },
+    { "id": "people-hr", "file": "people-hr.cnerd-team.json" }
+  ]
+}

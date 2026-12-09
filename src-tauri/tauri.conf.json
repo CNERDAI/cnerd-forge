@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "CNerd Forge",
+  "version": "0.1.172",
+  "identifier": "com.cnerd.agentcenter",
+  "build": {
+    "beforeDevCommand": "pnpm cli:stage && pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm cli:stage:release && pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "CNerd Forge",
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "width": 1320,
+        "height": 820,
+        "minWidth": 520,
+        "minHeight": 640,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data: asset: http://asset.localhost; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "externalBin": ["binaries/cnerd"],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/setup.ico",
+        "uninstallerIcon": "icons/setup.ico"
+      }
+    },
+    "macOS": {
+      "signingIdentity": "Developer ID Application: LandWorks Services LLC (6T5YW8BTR2)"
+    },
+    "resources": ["resources/skills/**/*", "resources/team-packs/**/*"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

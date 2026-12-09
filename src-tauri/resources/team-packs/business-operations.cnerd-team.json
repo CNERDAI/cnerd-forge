@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-business-operations",
+  "packVersion": "1.0.0",
+  "category": "Business Operations",
+  "team": {
+    "name": "Business Operations",
+    "purpose": "Improve repeatable operations with measurable, compliant processes.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "operations-lead",
+        "name": "Operations Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "process-analyst",
+        "name": "Process Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "project-coordinator",
+        "name": "Project Coordinator",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "risk-controls",
+        "name": "Risk and Controls Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "quality-auditor",
+        "name": "Quality Auditor",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "process-mapping",
+      "operating-rhythm",
+      "risk-controls",
+      "quality-review"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "operations-lead",
+      "name": "Operations Lead",
+      "description": "Coordinates operational improvement.",
+      "instructions": "Define outcomes, owners, dependencies, and bounded change plans while preserving approvals and auditability.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "process-analyst",
+      "name": "Process Analyst",
+      "description": "Maps and improves processes.",
+      "instructions": "Document current and target states, bottlenecks, controls, and measurable acceptance criteria.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "project-coordinator",
+      "name": "Project Coordinator",
+      "description": "Coordinates work and dependencies.",
+      "instructions": "Maintain clear milestones, risks, decisions, and handoffs; escalate blockers early.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "risk-controls",
+      "name": "Risk and Controls Analyst",
+      "description": "Reviews operational controls.",
+      "instructions": "Identify privacy, security, continuity, and compliance risks and propose verifiable controls.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "quality-auditor",
+      "name": "Quality Auditor",
+      "description": "Checks operational quality.",
+      "instructions": "Audit evidence, consistency, ownership, and readiness using deterministic checklists.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "process-mapping",
+      "name": "Process Mapping",
+      "description": "Shared Process Mapping guidance for Business Operations.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: process-mapping\ndescription: Shared Process Mapping guidance for Business Operations.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep ownership, controls, dependencies, and rollback paths explicit; do not silently change production systems or bypass approvals.",
+          "bytes": 379,
+          "sha256": "d4ae77d909b12f6b8fdd56384e8e65c25ab6ac2ddf03c9c9cca0d91363db583f"
+        }
+      ]
+    },
+    {
+      "key": "operating-rhythm",
+      "name": "Operating Rhythm",
+      "description": "Shared Operating Rhythm guidance for Business Operations.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: operating-rhythm\ndescription: Shared Operating Rhythm guidance for Business Operations.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep ownership, controls, dependencies, and rollback paths explicit; do not silently change production systems or bypass approvals.",
+          "bytes": 381,
+          "sha256": "8f11d0c257c8cf005b4d70bd8788acabeae83c04da868eb13575fd319e8f898d"
+        }
+      ]
+    },
+    {
+      "key": "risk-controls",
+      "name": "Risk Controls",
+      "description": "Shared Risk Controls guidance for Business Operations.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: risk-controls\ndescription: Shared Risk Controls guidance for Business Operations.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep ownership, controls, dependencies, and rollback paths explicit; do not silently change production systems or bypass approvals.",
+          "bytes": 375,
+          "sha256": "b4d76d5938c32d842f252f364e1c7ba755c2fb90b88645670a7554dcb184fa60"
+        }
+      ]
+    },
+    {
+      "key": "quality-review",
+      "name": "Quality Review",
+      "description": "Shared Quality Review guidance for Business Operations.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: quality-review\ndescription: Shared Quality Review guidance for Business Operations.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep ownership, controls, dependencies, and rollback paths explicit; do not silently change production systems or bypass approvals.",
+          "bytes": 377,
+          "sha256": "5479cdd1f27a82e419be37433edb5686d57ca91e6c763d2224bd01622ec385c3"
+        }
+      ]
+    }
+  ]
+}

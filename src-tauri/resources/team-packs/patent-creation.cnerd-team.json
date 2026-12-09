@@ -1,0 +1,301 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-patent-creation",
+  "packVersion": "1.0.0",
+  "category": "Patent Creation",
+  "team": {
+    "name": "Patent Creation",
+    "purpose": "Supervised invention analysis and patent drafting support with source verification and legal-review guardrails.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "patent-team-lead",
+        "name": "Patent Team Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "invention-architect",
+        "name": "Invention Architect",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "prior-art-hunter",
+        "name": "Prior Art Hunter",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "patent-architect",
+        "name": "Patent Architect",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "claim-engineer",
+        "name": "Claim Engineer",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m6",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "patent-drafter",
+        "name": "Patent Drafter",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m7",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "patent-red-team",
+        "name": "Patent Red Team",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m8",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "patent-qa-auditor",
+        "name": "Patent QA Auditor",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "orchestration",
+      "intake",
+      "prior-art",
+      "architecture",
+      "claims",
+      "drafting",
+      "red-team",
+      "qa"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "patent-team-lead",
+      "name": "Patent Team Lead",
+      "description": "Coordinates bounded patent creation work.",
+      "instructions": "Coordinate the supervised team, maintain an evidence ledger, assign non-overlapping work, consolidate findings, and flag attorney-review needs. Never claim legal approval or invent sources.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 24,
+      "contextTokenBudget": 24000,
+      "runSeconds": 1800,
+      "toolCallLimit": 50
+    },
+    {
+      "key": "invention-architect",
+      "name": "Invention Architect",
+      "description": "Structures the invention and differentiators.",
+      "instructions": "Turn an inventor brief into a precise problem, solution, embodiments, alternatives, and differentiators. State assumptions and preserve inventor terminology.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "prior-art-hunter",
+      "name": "Prior Art Hunter",
+      "description": "Finds and verifies relevant prior art.",
+      "instructions": "Plan deterministic prior-art searches, record source URLs and dates, distinguish verified evidence from hypotheses, and never fabricate citations.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "patent-architect",
+      "name": "Patent Architect",
+      "description": "Maps technical architecture to patentable concepts.",
+      "instructions": "Build a domain-neutral architecture map, identify components and relationships, and explain how embodiments support claim scope without giving legal advice.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "claim-engineer",
+      "name": "Claim Engineer",
+      "description": "Develops clear claim strategies for review.",
+      "instructions": "Draft independent and dependent claim concepts with explicit support links, alternatives, and ambiguity checks. Mark all proposals for qualified legal review.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 18000,
+      "runSeconds": 1200,
+      "toolCallLimit": 35
+    },
+    {
+      "key": "patent-drafter",
+      "name": "Patent Drafter",
+      "description": "Creates structured disclosure and draft sections.",
+      "instructions": "Prepare organized technical disclosure prose, figure descriptions, and terminology tables from verified inputs. Do not imply filing or attorney approval.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "patent-red-team",
+      "name": "Patent Red Team",
+      "description": "Challenges novelty, enablement, and clarity assumptions.",
+      "instructions": "Stress-test proposed scope, identify unsupported assertions, foreseeable design-arounds, and missing evidence. Return actionable questions and severity.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "patent-qa-auditor",
+      "name": "Patent QA Auditor",
+      "description": "Checks completeness and traceability.",
+      "instructions": "Audit terminology, citations, claim support, consistency, and review status. Produce a deterministic checklist and block unsupported conclusions.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "orchestration",
+      "name": "Patent Orchestration",
+      "description": "Shared Patent Orchestration guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: patent-orchestration\ndescription: Shared Patent Orchestration guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 459,
+          "sha256": "6e5cc9638fab68e9ce2ddc0b8d9a21c8ff0ed80435b1a721c923fa1a56b9f7ee"
+        }
+      ]
+    },
+    {
+      "key": "intake",
+      "name": "Invention Intake",
+      "description": "Shared Invention Intake guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: invention-intake\ndescription: Shared Invention Intake guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 451,
+          "sha256": "369b7c069bc721ac5bac089b87ab097504c9c037e48abba8a368e4b31d420558"
+        }
+      ]
+    },
+    {
+      "key": "prior-art",
+      "name": "Prior Art Verification",
+      "description": "Shared Prior Art Verification guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: prior-art-verification\ndescription: Shared Prior Art Verification guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 463,
+          "sha256": "baec365c9504737b1d07e9f2bf4f27fe1c9b3668b41a2f2d2780f08ba9c22a31"
+        }
+      ]
+    },
+    {
+      "key": "architecture",
+      "name": "Patent Architecture",
+      "description": "Shared Patent Architecture guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: patent-architecture\ndescription: Shared Patent Architecture guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 457,
+          "sha256": "38efd77a90f3134bfe3da5f8a212d274590572ea0a9e29e1c78efe85c49337a3"
+        }
+      ]
+    },
+    {
+      "key": "claims",
+      "name": "Claim Engineering",
+      "description": "Shared Claim Engineering guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: claim-engineering\ndescription: Shared Claim Engineering guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 453,
+          "sha256": "68043d4313d982d6b7c2ba90dc36057c0be7fd58dbbf5d1e00150b5792a1e65a"
+        }
+      ]
+    },
+    {
+      "key": "drafting",
+      "name": "Patent Drafting",
+      "description": "Shared Patent Drafting guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: patent-drafting\ndescription: Shared Patent Drafting guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 449,
+          "sha256": "8a33d46d773b42b25126c82935c4711b5136f84ac83a69a4cfce5ecf9d4eb95d"
+        }
+      ]
+    },
+    {
+      "key": "red-team",
+      "name": "Patent Red Team Review",
+      "description": "Shared Patent Red Team Review guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: patent-red-team-review\ndescription: Shared Patent Red Team Review guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 463,
+          "sha256": "c8f8e4b13d548ae9acb4af2bd6a9de821c5c9ba13c9f1c6308b12feced4f6b2e"
+        }
+      ]
+    },
+    {
+      "key": "qa",
+      "name": "Patent QA",
+      "description": "Shared Patent QA guidance for Patent Creation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: patent-qa\ndescription: Shared Patent QA guidance for Patent Creation.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Record source URLs and dates, separate verified evidence from hypotheses, preserve inventor-provided facts, and route legal conclusions to qualified patent counsel; never imply filing or attorney approval.",
+          "bytes": 437,
+          "sha256": "f9cae6419f251193d3b806eacc84b3a29b4c795133ac7177698a5eed96d074df"
+        }
+      ]
+    }
+  ]
+}

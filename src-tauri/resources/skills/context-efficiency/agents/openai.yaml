@@ -1,0 +1,7 @@
+interface:
+  display_name: "Context Efficiency"
+  short_description: "Select relevant context and compact handoffs"
+  default_prompt: "Use $context-efficiency to prepare relevant evidence for this task, avoid duplicate context, and distinguish measured usage from estimates."
+
+policy:
+  allow_implicit_invocation: true

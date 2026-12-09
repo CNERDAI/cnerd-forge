@@ -1,0 +1,231 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "formatVersion",
+    "packId",
+    "packVersion",
+    "category",
+    "team"
+  ],
+  "properties": {
+    "format": {
+      "const": "cnerd-agent-team-pack"
+    },
+    "formatVersion": {
+      "const": 1
+    },
+    "packId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "packVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "team": {
+      "$ref": "#/$defs/team"
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/agent"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/skill"
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CNerd Forge Team Pack v1",
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "encoding", "contents", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "encoding": {
+          "type": "string",
+          "enum": ["utf8", "base64"]
+        },
+        "contents": {
+          "type": "string"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^(sha256:)?[a-f0-9]{64}$"
+        }
+      }
+    },
+    "agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "name",
+        "description",
+        "instructions",
+        "sandboxMode",
+        "contextFileLimit",
+        "contextTokenBudget",
+        "runSeconds",
+        "toolCallLimit"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "instructions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sandboxMode": {
+          "type": "string",
+          "enum": ["read-only", "workspace-write"]
+        },
+        "contextFileLimit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        },
+        "contextTokenBudget": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        },
+        "runSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        },
+        "toolCallLimit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        }
+      }
+    },
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "sourceKind", "sourceId", "name", "isLead"],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceKind": {
+          "type": "string",
+          "enum": ["embedded-agent", "builtin-role"]
+        },
+        "sourceId": {
+          "type": "string"
+        },
+        "agentKey": {
+          "type": ["string", "null"]
+        },
+        "name": {
+          "type": "string"
+        },
+        "isLead": {
+          "type": "boolean"
+        },
+        "included": {
+          "type": "boolean"
+        }
+      }
+    },
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "name", "description", "files"],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/file"
+          }
+        },
+        "bundledSkillId": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "team": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "purpose", "leadMemberKey", "members"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "leadMemberKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/member"
+          },
+          "maxItems": 32
+        },
+        "sharedSkillKeys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "bundledSkillIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

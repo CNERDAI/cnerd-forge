@@ -1,0 +1,7 @@
+interface:
+  display_name: "Operational Integrity"
+  short_description: "Preserve state and verify consequential changes"
+  default_prompt: "Use $operational-integrity to complete this operation with preserved invariants, recovery, and fresh verification evidence."
+
+policy:
+  allow_implicit_invocation: true

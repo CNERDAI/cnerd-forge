@@ -1,0 +1,9 @@
+{
+  "source": "User-authorized local CNERD skill",
+  "license": "CNERD user-authorized bundled content",
+  "bundleVersion": "1.0.0",
+  "reviewedAt": "2026-09-13",
+  "updatedAt": "2026-09-13T19:22:34-04:00",
+  "designReferences": ["https://github.com/DietrichGebert/ponytail"],
+  "adaptation": "Original CNERD instructions informed by a user-requested design review; no Ponytail code or hooks bundled."
+}

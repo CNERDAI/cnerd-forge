@@ -1,0 +1,22 @@
+dist
+# Retained release previews/evidence are not application source.
+artifacts
+node_modules
+src-tauri/target
+src-tauri/gen
+src/modules/codex-adapter/generated
+pnpm-lock.yaml
+.cnerd
+CNERD Analysis
+
+**/*.sync-conflict-*
+
+# Preserve pinned third-party add-ons byte-for-byte.
+src-tauri/resources/skills/design-taste-frontend
+src-tauri/resources/skills/reverse-engineer-anything
+
+# Retained evidence packets are bound to recorded hashes; never reformat them.
+docs/public-preview
+docs/quality/*/
+src-tauri/resources/skills/operational-integrity/references/former-library-definition.md
+src-tauri/resources/skills/operational-integrity/references/former-personal-definition.md

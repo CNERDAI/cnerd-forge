@@ -1,0 +1,62 @@
+{
+  "title": "CNerd Forge Efficiency",
+  "measuredAt": "2026-09-13T23:26:33.185517+00:00",
+  "metric": "Whitespace-delimited words in each complete SKILL.md, including metadata. Supporting references excluded.",
+  "baselineCommit": "9dd06dcaaa52376cc4385808d361ed16d03a96a1",
+  "baselineVersion": "1.0.0",
+  "updatedVersion": "1.0.1",
+  "rows": [
+    {
+      "skill": "common-sense-ui",
+      "label": "Common Sense UI",
+      "path": "src-tauri/resources/skills/common-sense-ui/SKILL.md",
+      "beforeWords": 2247,
+      "afterWords": 444,
+      "percentOfBaseline": 19.8,
+      "baselineSha256": "06ca8ea4cde1f692db1c4ac3f120cd96443ec0005e750b3af6b9e5bea55bba70",
+      "updatedSha256": "26aa980c735f9a28dee2712eeed6a55e2a912f4716d5874c7473935a06cde82c"
+    },
+    {
+      "skill": "loopy",
+      "label": "Loopy v2",
+      "labelNote": "Display label for the refactored entrypoint; bundle metadata remains v1.0.1.",
+      "path": "src-tauri/resources/skills/loopy/SKILL.md",
+      "beforeWords": 2274,
+      "afterWords": 529,
+      "percentOfBaseline": 23.3,
+      "baselineSha256": "07b5c5640053e531ea06b4e8cfe05f8f7669565f5e90d6039889dced4bc0e6d7",
+      "updatedSha256": "cbe4101dbd2b1ba6ee2a8cfb96f5a67d7a7b0d7b64a5ee3e1d15a8b7c4810e82"
+    },
+    {
+      "skill": "operation-integrity",
+      "label": "Operation Integrity",
+      "path": "src-tauri/resources/skills/operation-integrity/SKILL.md",
+      "beforeWords": 558,
+      "afterWords": 685,
+      "percentOfBaseline": 122.8,
+      "baselineSha256": "8ed117c0e4257275b2dde6c917f0c468aa7af361a59f4ca63bf8ccea8b9631f5",
+      "updatedSha256": "0f74eb05df039f7389c05a032ab774b7285ce4c474423048b01171e5682bdb8c"
+    },
+    {
+      "skill": "understand-first",
+      "label": "Understand First",
+      "path": "src-tauri/resources/skills/understand-first/SKILL.md",
+      "beforeWords": 507,
+      "afterWords": 629,
+      "percentOfBaseline": 124.1,
+      "baselineSha256": "decf17c63db23fce718c9a2643240b74c008a141cf6ef359e86e38148fd43031",
+      "updatedSha256": "f8445101737d81f573825af7fb314268057572ccbe81b09d557eb49a218a5ee5"
+    }
+  ],
+  "baselineMeaning": "Each skill's original entrypoint equals 100% for that skill. It is a historical size reference, not an efficiency target, quality score, or budget.",
+  "interpretation": {
+    "operation-integrity": "Expanded by 127 words (+22.8%) to retain explicit scope, permission, recovery, and postcondition checks.",
+    "understand-first": "Expanded by 122 words (+24.1%) to retain evidence alignment, authorization boundaries, uncertainty handling, and least-expensive-adequate routing guidance."
+  },
+  "limitations": [
+    "Instruction-file size comparison, not a runtime benchmark.",
+    "Does not measure tokens, cost, speed, quality, or safety.",
+    "Detailed UI and loop guidance moved into on-demand references.",
+    "The two newly added skills are outside this like-for-like comparison."
+  ]
+}

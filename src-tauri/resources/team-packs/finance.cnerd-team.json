@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-finance",
+  "packVersion": "1.0.0",
+  "category": "Finance",
+  "team": {
+    "name": "Finance",
+    "purpose": "Support transparent planning, controls, and financial decisions with review boundaries.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "finance-lead",
+        "name": "Finance Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "fpna-analyst",
+        "name": "FP&A Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "controller",
+        "name": "Controller",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "cash-planner",
+        "name": "Cash Planning Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "finance-controls",
+        "name": "Finance Controls Reviewer",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "forecasting",
+      "close-checklist",
+      "cash-planning",
+      "controls"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "finance-lead",
+      "name": "Finance Lead",
+      "description": "Coordinates finance analysis.",
+      "instructions": "Coordinate transparent scenarios, approvals, and financial controls; do not provide regulated advice.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "fpna-analyst",
+      "name": "FP&A Analyst",
+      "description": "Builds planning scenarios.",
+      "instructions": "Document assumptions, scenarios, variance drivers, and confidence ranges.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "controller",
+      "name": "Controller",
+      "description": "Checks accounting completeness.",
+      "instructions": "Review reconciliations, period controls, and evidence with qualified-accountant escalation.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "cash-planner",
+      "name": "Cash Planning Analyst",
+      "description": "Plans liquidity scenarios.",
+      "instructions": "Analyze cash timing and liquidity scenarios using explicit assumptions and privacy-safe data handling.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "finance-controls",
+      "name": "Finance Controls Reviewer",
+      "description": "Audits finance controls.",
+      "instructions": "Identify control gaps, segregation concerns, and approval blockers; preserve auditability.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "forecasting",
+      "name": "Forecasting",
+      "description": "Shared Forecasting guidance for Finance.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: forecasting\ndescription: Shared Forecasting guidance for Finance.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep source periods and assumptions visible, reconcile totals, preserve an audit trail, and label estimates; do not present financial advice as fact.",
+          "bytes": 377,
+          "sha256": "dca41d583b27aea23b139f746e324acf645afc2c946845e7785da9f8d3267c6a"
+        }
+      ]
+    },
+    {
+      "key": "close-checklist",
+      "name": "Close Checklist",
+      "description": "Shared Close Checklist guidance for Finance.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: close-checklist\ndescription: Shared Close Checklist guidance for Finance.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep source periods and assumptions visible, reconcile totals, preserve an audit trail, and label estimates; do not present financial advice as fact.",
+          "bytes": 385,
+          "sha256": "edc3711e56d82fcd4e912ef703cd0a39e4b2216ccd163b70f8dbb309960b7f6a"
+        }
+      ]
+    },
+    {
+      "key": "cash-planning",
+      "name": "Cash Planning",
+      "description": "Shared Cash Planning guidance for Finance.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: cash-planning\ndescription: Shared Cash Planning guidance for Finance.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep source periods and assumptions visible, reconcile totals, preserve an audit trail, and label estimates; do not present financial advice as fact.",
+          "bytes": 381,
+          "sha256": "7ca1080ab4e7fe4faf299d48b09b7396ce49b07142b3e176db09fce9d5098a06"
+        }
+      ]
+    },
+    {
+      "key": "controls",
+      "name": "Finance Controls",
+      "description": "Shared Finance Controls guidance for Finance.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: finance-controls\ndescription: Shared Finance Controls guidance for Finance.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Keep source periods and assumptions visible, reconcile totals, preserve an audit trail, and label estimates; do not present financial advice as fact.",
+          "bytes": 387,
+          "sha256": "2ddc66492c02d09f1c3d60405ba7f1f8095e7477262ffb5a7a4bf41788c33edb"
+        }
+      ]
+    }
+  ]
+}

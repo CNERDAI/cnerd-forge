@@ -1,0 +1,42 @@
+{
+  "product": "CNerd Forge",
+  "installedVersion": "0.1.152",
+  "platform": "macOS",
+  "profile": "Normal",
+  "captureDate": "2026-10-15",
+  "privacyReview": "Visual review and local macOS OCR completed; no configured patterns flagged.",
+  "images": [
+    {
+      "file": "2026-10-15-forge-about.jpg",
+      "width": 2640,
+      "height": 1642,
+      "bytes": 319722,
+      "sha256": "13eb6178d69916428047db2e9e95e00e69b7b18d5d5d829ad105c2db3ba66789",
+      "metadataReview": "EXIF dimensions only; empty IPTC resource with empty-record digest; no JPEG comment."
+    },
+    {
+      "file": "2026-10-15-forge-permissions.jpg",
+      "width": 2640,
+      "height": 1642,
+      "bytes": 329938,
+      "sha256": "bed3b2f8dd997852e65b82a482009f5b0bc2985eaf4d580c8588bde080262e64",
+      "metadataReview": "EXIF dimensions only; empty IPTC resource with empty-record digest; no JPEG comment."
+    },
+    {
+      "file": "2026-10-15-forge-scheduler.jpg",
+      "width": 2640,
+      "height": 1642,
+      "bytes": 331204,
+      "sha256": "e9f8f1b0f6ace8738d0dbad4f458c1ed267520fdbc7723f15967655ee6def53b",
+      "metadataReview": "EXIF dimensions only; empty IPTC resource with empty-record digest; no JPEG comment."
+    },
+    {
+      "file": "2026-10-15-forge-workspace.jpg",
+      "width": 2640,
+      "height": 1642,
+      "bytes": 324200,
+      "sha256": "c6ddfe550e6351aad0da4657c96e896b9a8836455faf78a3d1bf99c45afa5fb6",
+      "metadataReview": "EXIF dimensions only; empty IPTC resource with empty-record digest; no JPEG comment."
+    }
+  ]
+}

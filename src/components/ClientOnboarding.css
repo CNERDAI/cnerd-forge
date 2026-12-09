@@ -1,0 +1,96 @@
+.client-onboarding-dialog {
+  width: min(760px, calc(100vw - 48px));
+  max-height: calc(100vh - 64px);
+  box-sizing: border-box;
+  overflow: auto;
+  border: 1px solid var(--border-color, #586170);
+  border-radius: 12px;
+  padding: 24px;
+  background: var(--panel-bg, #20232b);
+  color: var(--text-primary, #f0f1f4);
+}
+.client-onboarding-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+.client-onboarding-dialog header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.client-onboarding-dialog h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.client-onboarding-dialog p {
+  line-height: 1.5;
+}
+.client-onboarding-dialog textarea {
+  box-sizing: border-box;
+  width: 100%;
+  display: block;
+  margin-top: 8px;
+  padding: 12px;
+  resize: vertical;
+  color: inherit;
+  background: var(--input-bg, #161920);
+  border: 1px solid var(--border-color, #586170);
+  border-radius: 6px;
+  font: inherit;
+}
+.onboarding-help {
+  font-size: 12px;
+  opacity: 0.8;
+}
+.onboarding-actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.onboarding-actions button {
+  padding: 9px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color, #586170);
+  background: var(--button-bg, #333b4b);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.onboarding-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.onboarding-decision {
+  border-top: 1px solid var(--border-color, #586170);
+  padding-top: 12px;
+  overflow-wrap: anywhere;
+}
+.onboarding-decision h1 {
+  font-size: 20px;
+}
+.onboarding-decision h2 {
+  font-size: 17px;
+}
+.onboarding-decision h3 {
+  font-size: 15px;
+}
+.onboarding-path {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.onboarding-spinner {
+  animation: onboarding-spin 1s linear infinite;
+}
+@keyframes onboarding-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .onboarding-spinner {
+    animation: none;
+  }
+}

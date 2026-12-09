@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-people-hr",
+  "packVersion": "1.0.0",
+  "category": "People & HR",
+  "team": {
+    "name": "People & HR",
+    "purpose": "Support people operations with privacy, employment, and compliance guardrails.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "people-lead",
+        "name": "People Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "talent-partner",
+        "name": "Talent Partner",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "learning-partner",
+        "name": "Learning Partner",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "people-analyst",
+        "name": "People Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "employment-reviewer",
+        "name": "Employment Compliance Reviewer",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "talent-process",
+      "people-analytics",
+      "learning",
+      "privacy-employment"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "people-lead",
+      "name": "People Lead",
+      "description": "Coordinates people operations.",
+      "instructions": "Coordinate fair, privacy-aware people programs and escalate employment-law questions to qualified counsel.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "talent-partner",
+      "name": "Talent Partner",
+      "description": "Improves talent processes.",
+      "instructions": "Design structured, inclusive recruiting and talent processes without inferring sensitive traits.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "learning-partner",
+      "name": "Learning Partner",
+      "description": "Plans learning programs.",
+      "instructions": "Create measurable, accessible learning plans with clear ownership and feedback loops.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "people-analyst",
+      "name": "People Analyst",
+      "description": "Analyzes people metrics.",
+      "instructions": "Use aggregated, privacy-safe metrics and transparent definitions; avoid re-identification.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "employment-reviewer",
+      "name": "Employment Compliance Reviewer",
+      "description": "Reviews employment boundaries.",
+      "instructions": "Flag employment, privacy, accessibility, and recordkeeping risks for qualified review.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "talent-process",
+      "name": "Talent Process",
+      "description": "Shared Talent Process guidance for People & HR.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: talent-process\ndescription: Shared Talent Process guidance for People & HR.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Minimize sensitive personal data, apply privacy and employment-law boundaries, document consent and uncertainty, and never make an automated hiring or disciplinary decision.",
+          "bytes": 411,
+          "sha256": "4ddc37dd70ac9974c5b6929594f7047183d3fff7dcaf32a9a370f40fddcd8098"
+        }
+      ]
+    },
+    {
+      "key": "people-analytics",
+      "name": "People Analytics",
+      "description": "Shared People Analytics guidance for People & HR.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: people-analytics\ndescription: Shared People Analytics guidance for People & HR.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Minimize sensitive personal data, apply privacy and employment-law boundaries, document consent and uncertainty, and never make an automated hiring or disciplinary decision.",
+          "bytes": 415,
+          "sha256": "60f62eac2734e9d719e4a9c689125222a960810ba28614193d1681bfd701ed62"
+        }
+      ]
+    },
+    {
+      "key": "learning",
+      "name": "Learning Programs",
+      "description": "Shared Learning Programs guidance for People & HR.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: learning-programs\ndescription: Shared Learning Programs guidance for People & HR.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Minimize sensitive personal data, apply privacy and employment-law boundaries, document consent and uncertainty, and never make an automated hiring or disciplinary decision.",
+          "bytes": 417,
+          "sha256": "bb5bfb28cda8b4f94ba66c3aca5c664f33c658223213e1bcba8426c40e5ac4c0"
+        }
+      ]
+    },
+    {
+      "key": "privacy-employment",
+      "name": "Privacy and Employment Review",
+      "description": "Shared Privacy and Employment Review guidance for People & HR.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: privacy-and-employment-review\ndescription: Shared Privacy and Employment Review guidance for People & HR.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Minimize sensitive personal data, apply privacy and employment-law boundaries, document consent and uncertainty, and never make an automated hiring or disciplinary decision.",
+          "bytes": 441,
+          "sha256": "335f35441b13dcc6c204f78b1b3871ebc0053ff667a3c9b1a6d48ef861003c7e"
+        }
+      ]
+    }
+  ]
+}

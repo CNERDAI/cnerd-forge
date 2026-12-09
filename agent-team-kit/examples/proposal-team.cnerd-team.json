@@ -1,0 +1,128 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "example-proposal-team",
+  "packVersion": "1.0.0",
+  "category": "Proposals",
+  "team": {
+    "name": "Proposal Team",
+    "purpose": "Prepare evidence-backed proposals for human review and approval.",
+    "leadMemberKey": "member-1",
+    "members": [
+      {
+        "key": "member-1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "proposal-lead",
+        "name": "Proposal Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "member-2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "requirements-analyst",
+        "name": "Requirements Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "member-3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "proposal-writer",
+        "name": "Proposal Writer",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "member-4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "proposal-reviewer",
+        "name": "Proposal Reviewer",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": ["proposal-compliance", "proposal-review"],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "proposal-lead",
+      "name": "Proposal Lead",
+      "description": "Proposal Lead for supervised proposal preparation.",
+      "instructions": "Coordinate the proposal against the stated requirements. Assign bounded reviews, reconcile findings, and obtain user approval before delivery. Never invent prices, commitments, or evidence.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 12,
+      "contextTokenBudget": 12000,
+      "runSeconds": 300,
+      "toolCallLimit": 20
+    },
+    {
+      "key": "requirements-analyst",
+      "name": "Requirements Analyst",
+      "description": "Requirements Analyst for supervised proposal preparation.",
+      "instructions": "Extract each requirement, deadline, evaluation criterion, and missing input. Build a compliance matrix linked to source evidence. Flag ambiguity for the lead.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 12,
+      "contextTokenBudget": 12000,
+      "runSeconds": 300,
+      "toolCallLimit": 20
+    },
+    {
+      "key": "proposal-writer",
+      "name": "Proposal Writer",
+      "description": "Proposal Writer for supervised proposal preparation.",
+      "instructions": "Draft a clear proposal using only approved scope and evidence. Mark unknowns and assumptions. Follow the compliance matrix and keep commitments subject to approval.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 12,
+      "contextTokenBudget": 12000,
+      "runSeconds": 300,
+      "toolCallLimit": 20
+    },
+    {
+      "key": "proposal-reviewer",
+      "name": "Proposal Reviewer",
+      "description": "Proposal Reviewer for supervised proposal preparation.",
+      "instructions": "Review completeness, traceability, consistency, and unsupported claims. Report specific corrections to the lead. Do not submit or send the proposal.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 12,
+      "contextTokenBudget": 12000,
+      "runSeconds": 300,
+      "toolCallLimit": 20
+    }
+  ],
+  "skills": [
+    {
+      "key": "proposal-compliance",
+      "name": "Proposal Compliance",
+      "description": "Proposal Compliance for evidence-backed proposal preparation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: proposal-compliance\ndescription: Proposal Compliance for evidence-backed proposal preparation.\n---\n\n# Proposal Compliance\n\nCreate a table of requirement, source, response location, status, and open question. Quote source identifiers accurately. Flag unsupported claims and missing requirements.\n",
+          "bytes": 305,
+          "sha256": "sha256:b8ba19b1b3177b19e4aa9bd7eabd897b04d30f61cd183c7235a8ca1e4de9af4d"
+        }
+      ]
+    },
+    {
+      "key": "proposal-review",
+      "name": "Proposal Review",
+      "description": "Proposal Review for evidence-backed proposal preparation.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: proposal-review\ndescription: Proposal Review for evidence-backed proposal preparation.\n---\n\n# Proposal Review\n\nCheck scope, deliverables, assumptions, evidence, schedule, pricing placeholders, and acceptance criteria. Return actionable findings and a readiness recommendation. Require user approval before submission.\n",
+          "bytes": 328,
+          "sha256": "sha256:d60ed5ec8504924ef51a369672feafc4437144edb56c787c51116d3277e9fc66"
+        }
+      ]
+    }
+  ]
+}

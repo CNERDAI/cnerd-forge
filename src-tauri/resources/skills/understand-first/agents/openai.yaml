@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand First"
+  short_description: "Align intent with a compact evidence brief"
+  default_prompt: "Use $understand-first to align on my outcome, constraints, relevant evidence, and acceptance criteria before planning or acting."

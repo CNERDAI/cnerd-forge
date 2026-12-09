@@ -1,0 +1,76 @@
+name: Bug report
+description: Report something in CNerd Forge that does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste secrets, private paths, or project content.** Remove API keys, tokens, account details, home-folder paths, file contents, prompts, and customer data from text, logs, and screenshots before you submit.
+
+        Report security vulnerabilities privately through a [security advisory](https://github.com/CNERDAI/cnerd-forge/security/advisories/new), not in this form.
+  - type: input
+    id: version
+    attributes:
+      label: Forge version
+      description: Shown in Settings → Help & About and in the lower-right corner of the status bar.
+      placeholder: v0.1.170
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system and architecture
+      options:
+        - macOS, Apple silicon
+        - macOS, Intel
+        - Windows x64
+        - Windows ARM64
+        - Linux ARM64
+        - Linux x64
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      placeholder: macOS 27.2 / Windows 11 24H2
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and runtime version, if relevant
+      description: For example, the Codex CLI version reported by `codex --version`.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a disposable project
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include any error message. Redact secrets, private paths, and project content first.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or screenshots
+      description: Optional. Check every line and image for secrets, private paths, and project content before attaching.
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed secrets, private paths, account details, and project content from this report.
+          required: true

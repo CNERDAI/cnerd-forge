@@ -1,0 +1,363 @@
+.simple-main.simple-project {
+  min-height: 0;
+  overflow-y: auto;
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+
+.simple-project-header h1 {
+  margin-bottom: 4px;
+}
+
+.simple-project .simple-path {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.simple-project p {
+  max-width: 72ch;
+}
+
+.simple-project-header p.simple-path {
+  max-width: none;
+  margin: 0 0 8px;
+}
+
+.simple-project-tools.simple-card-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 12px;
+  margin-block: 18px;
+}
+
+.simple-project .simple-project-tool {
+  display: grid;
+  align-content: start;
+  gap: 9px;
+  min-width: 0;
+  padding: 10px;
+  background: var(--surface-raised);
+}
+
+.simple-project-tool:has(button[aria-expanded="true"]) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.simple-project .simple-project-tool > .button {
+  display: flex;
+  justify-content: flex-start;
+  min-height: 36px;
+  height: auto;
+  gap: 8px;
+  padding: 7px 9px;
+  border-color: var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  font-size: 13px;
+  font-weight: 640;
+}
+
+.simple-project
+  .simple-project-tool
+  > .button:is(:hover, [aria-expanded="true"]) {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.simple-project .simple-project-tool > .button-primary {
+  border-color: var(--accent-strong);
+  background: var(--accent-strong);
+  color: var(--bg);
+}
+
+.simple-project .simple-project-tool > .button-primary:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.simple-project-tool svg {
+  flex-shrink: 0;
+}
+
+.simple-project .simple-project-tool p {
+  margin: 0 3px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.simple-project .button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.simple-project-panel.simple-section,
+.simple-project-updater-header {
+  padding: 14px 16px;
+}
+
+.simple-project-panel.simple-section {
+  margin: 18px 0 0;
+}
+
+.simple-project-panel > :last-child {
+  margin-bottom: 0;
+}
+
+.simple-project
+  :is(
+    .simple-project-panel > p,
+    .simple-project-updater-header > p,
+    .simple-project-review .simple-editor-header > p
+  ) {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.simple-project .simple-project-copy-controls .simple-field {
+  max-width: 380px;
+}
+
+.simple-project .simple-project-copy-controls .button {
+  align-self: end;
+}
+
+.simple-project-no-project {
+  display: grid;
+  align-items: safe center;
+}
+
+.simple-project .simple-project-empty {
+  justify-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 52ch;
+  margin: 14px auto;
+  background: var(--surface);
+  text-align: center;
+}
+
+.simple-project-empty h1 {
+  margin: 0;
+  color: var(--text);
+}
+
+.simple-project-group-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.simple-project-result-group .simple-project-group-heading {
+  margin: 0 0 8px;
+}
+
+.simple-project-count,
+.simple-project-status {
+  width: fit-content;
+  max-width: 100%;
+  padding: 2px 8px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface-muted);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.simple-project-status[data-tone="warning"] {
+  border-color: color-mix(in srgb, var(--warning) 35%, var(--border));
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.simple-project-status[data-tone="success"] {
+  border-color: color-mix(in srgb, var(--success) 35%, var(--border));
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.simple-project-status[data-tone="info"] {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.simple-project-cards,
+.simple-project-locations {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.simple-project-cards {
+  display: grid;
+  gap: 8px;
+}
+
+.simple-project .simple-project-card {
+  min-width: 0;
+  padding: 10px 14px;
+  background: var(--surface-raised);
+}
+
+.simple-project-card h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.simple-project-locations > li {
+  padding-block: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.simple-project-locations > li:last-child {
+  padding-bottom: 0;
+}
+
+.simple-project-location {
+  display: grid;
+  align-items: center;
+  gap: 6px 14px;
+  min-width: 0;
+}
+
+.simple-project-file-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 10px;
+  min-width: 0;
+}
+
+.simple-project-file-meta > * {
+  min-width: 0;
+}
+
+.simple-project-file-meta .simple-project-status {
+  max-width: min(100%, 40ch);
+}
+
+.simple-project-location-project {
+  margin-bottom: 3px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.simple-project p.simple-project-location-note {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.simple-project .simple-project-row-actions {
+  margin: 0;
+}
+
+.simple-project-row-actions:empty {
+  display: none;
+}
+
+.simple-project-row-actions .button {
+  min-height: 30px;
+  padding: 4px 9px;
+  background: var(--surface-muted);
+}
+
+.simple-project .simple-project-review {
+  margin-block: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.simple-project-review .simple-editor-header {
+  background: var(--surface-raised);
+}
+
+.simple-project-review .simple-editor-header :is(h3, h5) {
+  margin: 0;
+  font-size: 15px;
+}
+
+.simple-project-review .simple-editor-body {
+  max-height: min(40dvh, 24rem);
+  padding: 12px 16px;
+  overflow: auto;
+}
+
+.simple-project-review .simple-editor-body:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.simple-project-review .simple-editor-body > :last-child {
+  margin-bottom: 0;
+}
+
+.simple-project-review .simple-editor-footer {
+  position: static;
+  margin: 0;
+  padding: 10px 16px;
+  align-items: center;
+}
+
+.simple-project-review pre {
+  min-width: 0;
+  max-height: min(26dvh, 16rem);
+  overflow: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.simple-project-review pre:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.simple-project-review .simple-comparison > div {
+  min-width: 0;
+}
+
+.simple-project-review .simple-field {
+  max-width: 380px;
+}
+
+.simple-project-review .simple-project-target {
+  height: auto;
+  margin-bottom: 8px;
+}
+
+.simple-project-target .simple-path {
+  display: block;
+}
+
+@container (max-width: 339px) {
+  .simple-project-tools.simple-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container (min-width: 700px) {
+  .simple-project-tools.simple-card-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@container (min-width: 760px) {
+  .simple-project-location:has(> .simple-project-row-actions:not(:empty)) {
+    grid-template-columns: minmax(0, 1fr) fit-content(48%);
+  }
+
+  .simple-project-location > .simple-project-row-actions {
+    grid-area: 1 / 2;
+    justify-content: flex-end;
+  }
+}

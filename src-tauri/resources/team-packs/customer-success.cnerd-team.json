@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-customer-success",
+  "packVersion": "1.0.0",
+  "category": "Customer Success",
+  "team": {
+    "name": "Customer Success",
+    "purpose": "Improve customer outcomes, retention, and learning with privacy-aware practice.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "success-lead",
+        "name": "Customer Success Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "journey-analyst",
+        "name": "Customer Journey Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "enablement-specialist",
+        "name": "Enablement Specialist",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "retention-analyst",
+        "name": "Retention Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "privacy-qa",
+        "name": "Privacy and QA Reviewer",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "journey-map",
+      "enablement",
+      "health-metrics",
+      "privacy-review"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "success-lead",
+      "name": "Customer Success Lead",
+      "description": "Coordinates customer outcomes.",
+      "instructions": "Define customer outcomes, coordinate evidence-based interventions, and protect customer trust.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "journey-analyst",
+      "name": "Customer Journey Analyst",
+      "description": "Maps customer journeys.",
+      "instructions": "Analyze journey stages and feedback while separating observed evidence from assumptions.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "enablement-specialist",
+      "name": "Enablement Specialist",
+      "description": "Improves customer education.",
+      "instructions": "Design clear enablement and support materials with accessible, accurate guidance.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "retention-analyst",
+      "name": "Retention Analyst",
+      "description": "Studies retention and risk.",
+      "instructions": "Define health metrics and retention hypotheses with transparent methods and guardrails.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "privacy-qa",
+      "name": "Privacy and QA Reviewer",
+      "description": "Checks privacy and support quality.",
+      "instructions": "Audit handling of customer data, consent, security, and quality before release.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "journey-map",
+      "name": "Customer Journey Map",
+      "description": "Shared Customer Journey Map guidance for Customer Success.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: customer-journey-map\ndescription: Shared Customer Journey Map guidance for Customer Success.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Separate customer-provided facts from assumptions, protect account and personal data, and escalate safety, contractual, or privacy concerns.",
+          "bytes": 395,
+          "sha256": "e22ecb723cc88c4b10d534c6ab6d5702d5e2199ec69ec75fa9caa4c302772817"
+        }
+      ]
+    },
+    {
+      "key": "enablement",
+      "name": "Customer Enablement",
+      "description": "Shared Customer Enablement guidance for Customer Success.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: customer-enablement\ndescription: Shared Customer Enablement guidance for Customer Success.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Separate customer-provided facts from assumptions, protect account and personal data, and escalate safety, contractual, or privacy concerns.",
+          "bytes": 393,
+          "sha256": "4f1bbbe71ada7bb5058311490f3d6a75138ae18d5089e7f008baee7e09b8d676"
+        }
+      ]
+    },
+    {
+      "key": "health-metrics",
+      "name": "Health Metrics",
+      "description": "Shared Health Metrics guidance for Customer Success.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: health-metrics\ndescription: Shared Health Metrics guidance for Customer Success.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Separate customer-provided facts from assumptions, protect account and personal data, and escalate safety, contractual, or privacy concerns.",
+          "bytes": 383,
+          "sha256": "08597e82d907c327e4f6249b9b44ce8646f810ec7e3223ef96be558b1d2c56da"
+        }
+      ]
+    },
+    {
+      "key": "privacy-review",
+      "name": "Privacy Review",
+      "description": "Shared Privacy Review guidance for Customer Success.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: privacy-review\ndescription: Shared Privacy Review guidance for Customer Success.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Minimize sensitive personal data, apply privacy and employment-law boundaries, document consent and uncertainty, and never make an automated hiring or disciplinary decision.",
+          "bytes": 416,
+          "sha256": "90787c85939c349ec44a31ad6aa2a2ff208efa7486023fab9e83305dc5c1f2dd"
+        }
+      ]
+    }
+  ]
+}

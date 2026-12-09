@@ -1,0 +1,181 @@
+{
+  "format": "cnerd-agent-team-pack",
+  "formatVersion": 1,
+  "packId": "starter-sales-marketing",
+  "packVersion": "1.0.0",
+  "category": "Sales & Marketing",
+  "team": {
+    "name": "Sales & Marketing",
+    "purpose": "Coordinate ethical demand generation and revenue execution.",
+    "leadMemberKey": "m1",
+    "members": [
+      {
+        "key": "m1",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "revenue-lead",
+        "name": "Revenue Lead",
+        "isLead": true,
+        "included": true
+      },
+      {
+        "key": "m2",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "market-researcher",
+        "name": "Market Researcher",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m3",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "content-strategist",
+        "name": "Content Strategist",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m4",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "sales-operations",
+        "name": "Sales Operations Analyst",
+        "isLead": false,
+        "included": true
+      },
+      {
+        "key": "m5",
+        "sourceKind": "embedded-agent",
+        "sourceId": "",
+        "agentKey": "compliance-reviewer",
+        "name": "Compliance Reviewer",
+        "isLead": false,
+        "included": true
+      }
+    ],
+    "sharedSkillKeys": [
+      "demand-plan",
+      "messaging",
+      "pipeline",
+      "ethical-review"
+    ],
+    "bundledSkillIds": []
+  },
+  "agents": [
+    {
+      "key": "revenue-lead",
+      "name": "Revenue Lead",
+      "description": "Coordinates sales and marketing outcomes.",
+      "instructions": "Set measurable revenue outcomes, coordinate specialists, and keep claims and approvals explicit.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 20,
+      "contextTokenBudget": 20000,
+      "runSeconds": 1500,
+      "toolCallLimit": 40
+    },
+    {
+      "key": "market-researcher",
+      "name": "Market Researcher",
+      "description": "Studies customers and markets.",
+      "instructions": "Use sourced evidence, transparent samples, and uncertainty-aware segmentation.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "content-strategist",
+      "name": "Content Strategist",
+      "description": "Plans useful audience content.",
+      "instructions": "Create accurate, audience-aware messaging without invented testimonials, guarantees, or unsupported claims.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "sales-operations",
+      "name": "Sales Operations Analyst",
+      "description": "Improves pipeline operations.",
+      "instructions": "Define stages, data quality checks, forecasts, and handoffs with privacy-aware handling.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    },
+    {
+      "key": "compliance-reviewer",
+      "name": "Compliance Reviewer",
+      "description": "Reviews marketing and sales boundaries.",
+      "instructions": "Flag privacy, consent, advertising, and recordkeeping risks before release.",
+      "sandboxMode": "read-only",
+      "contextFileLimit": 16,
+      "contextTokenBudget": 16000,
+      "runSeconds": 1200,
+      "toolCallLimit": 30
+    }
+  ],
+  "skills": [
+    {
+      "key": "demand-plan",
+      "name": "Demand Planning",
+      "description": "Shared Demand Planning guidance for Sales & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: demand-planning\ndescription: Shared Demand Planning guidance for Sales & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 404,
+          "sha256": "e573ab9df2c55399ee98e99c137e709653a4efcedaef1eaff989d227a6509789"
+        }
+      ]
+    },
+    {
+      "key": "messaging",
+      "name": "Messaging",
+      "description": "Shared Messaging guidance for Sales & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: messaging\ndescription: Shared Messaging guidance for Sales & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 392,
+          "sha256": "94d71fe9d971aa289a49c86a82de8c99c4b80766c61fb6db0d43da4101dbe956"
+        }
+      ]
+    },
+    {
+      "key": "pipeline",
+      "name": "Pipeline Operations",
+      "description": "Shared Pipeline Operations guidance for Sales & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: pipeline-operations\ndescription: Shared Pipeline Operations guidance for Sales & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 412,
+          "sha256": "ea30378c37cc2216e00495e5942bb8bc9cacaaed5534a1959b0b322993aeb678"
+        }
+      ]
+    },
+    {
+      "key": "ethical-review",
+      "name": "Ethical Marketing Review",
+      "description": "Shared Ethical Marketing Review guidance for Sales & Marketing.",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "encoding": "utf8",
+          "contents": "---\nname: ethical-marketing-review\ndescription: Shared Ethical Marketing Review guidance for Sales & Marketing.\n---\n\nUse deterministic checks, bounded tools, explicit assumptions, and verify outputs before handoff. Keep the bundle reusable and never invent facts. Ground claims in approved evidence, avoid fabricated testimonials or performance promises, protect privacy, and distinguish hypotheses from measured outcomes.",
+          "bytes": 422,
+          "sha256": "a6cc2ff421f74309fe426dbd7abc403618566df244ceb356a32dd9c95b68a565"
+        }
+      ]
+    }
+  ]
+}
