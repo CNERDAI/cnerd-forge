@@ -1,8 +1,10 @@
 # CNerd Forge
 
-**An open-source desktop control center for Codex projects, reusable agents, and skills.**
+![CNerd Forge. Manage AI agents and skills. Keep them current as new AI models are released.](docs/images/forge-agents-and-skills.png)
 
-Bring project context, AI-assisted work, permissions, and review into one workspace. Create reusable teams, inspect agent activity, and keep the decisions behind your work close to the project.
+**CNerd Forge is an open-source desktop app for managing AI agents and skills across projects.**
+
+When a new large language model (LLM) comes out, use your Forge library to review and update agent instructions and skill bundles. The Agent Updater and Skills Updater compare project copies with your library so you can review differences and publish approved updates to selected projects.
 
 <p>
   <a href="https://forge.cnerd.ai/downloads/"><img src="docs/images/downloads/download-mac.svg" alt="Download for Mac — opens the Forge downloads page" width="248" height="72"></a>
