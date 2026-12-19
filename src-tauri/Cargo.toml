@@ -56,7 +56,7 @@ sha2 = "0.10"
 base64 = "0.22"
 libc = "0.2"
 interprocess = { version = "2.4.3", features = ["tokio"] }
-dirs = "6"
+dirs = "7"
 dunce = "=1.0.5"
 keyring = "4.1.5"
 widestring = "1"
